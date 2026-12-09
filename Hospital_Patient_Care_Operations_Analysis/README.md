@@ -330,7 +330,7 @@ It was a valuable step in strengthening my SQL and Data Analytics skills.
 
 ## 👨‍💻 About Me
 
-**Prasanna Panchumarthi**
+**Yagnapriya Pichala**
 
 B.Tech – Computer Science & Engineering
 
@@ -365,13 +365,6 @@ Aspiring **Data Analyst** with an interest in:
 ## 🙏 Acknowledgement
 
 I would like to thank my trainers and mentors for their guidance and support throughout my SQL and Data Analytics learning journey.
-
-Special thanks to:
-
-- **Raghu Ram Aduri Sir**
-- **Kalpana Katiki Reddy Mam**
-- **Vishwanath Nyathani Sir**
-- **Innomatics Research Labs**
 
 ---
 
