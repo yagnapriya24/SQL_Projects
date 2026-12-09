@@ -47,7 +47,7 @@ The ER diagram represents the database tables and their relationships.
 
 ## Entity Relationship Diagram
 
-![Hospital ER Diagram](https://github.com/user-attachments/assets/93b05743-4ec4-4308-aa17-4e97182a1ca2)
+<img width="1917" height="916" alt="Hospital ER Diagram" src="https://github.com/user-attachments/assets/16284d69-88d1-42a0-8555-5a76fcae351b" />
 
 ## 📊 Key Analysis Questions
 
