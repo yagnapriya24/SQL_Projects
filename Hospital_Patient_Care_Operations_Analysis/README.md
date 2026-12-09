@@ -160,7 +160,7 @@ This approach helped convert structured hospital data into useful operational in
 
 Based on the project analysis:
 
-- **Delhi** had the highest appointment volume.
+- **Kochi** had the highest appointment volume.
 - Appointment demand varied across service types and priority levels.
 - Appointment volume showed variation across different months.
 - **General patients** had the highest patient and appointment volume.
@@ -219,17 +219,10 @@ Hospital-Patient-Care-Operations-Analysis/
 ├── SQL/
 │   └── Hospital_Op_Analytics_SQL_Project.sql
 │
-├── ER_Diagram/
-│   └── Hospital_ER_Diagram.png
-│
 ├── Presentation/
-│   └── Hospital Patient Care Operations Analysis.pptx
-│
-└── Screenshots/
-    └── SQL_Query_Results.png
-```
+  └── Hospital Patient Care Operations Analysis.pptx
 
-> **Note:** The `Screenshots` folder is optional. Add query-result screenshots if you want to showcase the analysis visually.
+```
 
 ---
 
