@@ -45,7 +45,9 @@ The database contains **5 interconnected tables**:
 
 The ER diagram represents the database tables and their relationships.
 
-![Hospital database Entity Relationship Diagram](https://github.com/user-attachments/assets/93b05743-4ec4-4308-aa17-4e97182a1ca2)
+## Entity Relationship Diagram
+
+![Hospital ER Diagram](https://github.com/user-attachments/assets/93b05743-4ec4-4308-aa17-4e97182a1ca2)
 
 ## 📊 Key Analysis Questions
 
